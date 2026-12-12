@@ -26,8 +26,8 @@ loaded it works offline (handy in a lab or with a poor connection).
 - Each program runs in its own background worker. One that runs for more than 5
   seconds, or prints more than 1 MB, is stopped, so an endless loop cannot freeze
   the page.
-- The first visit downloads about 100 MB (the compiler and C library), compressed
-  in transit. The browser keeps it, so later visits start in a few seconds.
+- The first visit downloads about 27 MB (the compiler and C library: 100 MB once
+  unpacked). The browser keeps it, so later visits start in a few seconds.
 
 ### Differences from a real computer
 
@@ -66,6 +66,14 @@ then open http://localhost:8000. Two things to check on another server:
 
 The build reads the exercises from `../exercises`, so changes there (new tests,
 new exercises) appear in the playground the next time you build it.
+
+## Updating the public copy
+
+The public playground is served from its own repository,
+[fmsabisai/c-primer-playground](https://github.com/fmsabisai/c-primer-playground),
+which holds a copy of this folder and of `exercises/`. After changing either here,
+copy them there and push: GitHub rebuilds and republishes the site in about a
+minute.
 
 ## Files
 

@@ -12,7 +12,7 @@ beginner exercises that check themselves, from *Hello, World!* to pointers,
   (`-std=c11 -Wall -Wextra -pedantic`).
 - **Private.** Your code is compiled and run inside your own browser and is never
   sent to a server.
-- **Works offline.** After the first visit (about 100 MB, once), it starts quickly
+- **Works offline.** After the first visit (a 27 MB download, once), it starts quickly
   and keeps working without a connection.
 - **Safe to experiment.** A program stuck in an endless loop is stopped after 5
   seconds.

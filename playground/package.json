@@ -1,0 +1,21 @@
+{
+  "name": "c-primer-playground",
+  "private": true,
+  "description": "A C compiler that runs in the browser, for the C Primer exercises",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "@bjorn3/browser_wasi_shim": "0.4.2",
+    "@codemirror/lang-cpp": "^6.0.2",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.38.0",
+    "@yowasp/clang": "22.0.0-git20695-13",
+    "codemirror": "^6.0.2"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.11",
+    "marked": "^16.0.0"
+  }
+}

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>C Playground · C Primer UNAM 2027</title>
+  <meta name="description" content="Write, compile and run C in your browser, and check the C Primer exercises. Nothing to install.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23e11b22'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='700' font-size='20' text-anchor='middle' fill='white'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body class="mode-exercises">
+  <header>
+    <img class="logo" src="unam-logo.png" alt="UNAM, University of Namibia" width="354" height="388">
+    <div class="brand">
+      <h1>C Playground</h1>
+      <p>C Primer · UNAM 2027</p>
+    </div>
+    <div class="modes" role="tablist" aria-label="Mode">
+      <button id="mode-exercises" role="tab" aria-selected="true" type="button">Exercises</button>
+      <button id="mode-free" role="tab" aria-selected="false" type="button">Free code</button>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite">
+      <span class="dot"></span><span id="status-text">Starting…</span>
+      <span class="bar"><span id="status-bar"></span></span>
+    </div>
+  </header>
+
+  <main>
+    <section id="task" aria-label="Exercise">
+      <label class="pick">
+        <span>Exercise</span>
+        <select id="exercise"></select>
+      </label>
+      <div id="task-body" class="prose"></div>
+    </section>
+
+    <section id="code" aria-label="Code">
+      <div class="toolbar">
+        <button id="run" class="primary" type="button" title="Compile and run (Ctrl+Enter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 5v14l12-7z" fill="currentColor"/></svg>Run
+        </button>
+        <button id="test" class="accent" type="button" title="Run every test (Ctrl+Shift+Enter)">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Check
+        </button>
+        <span class="spacer"></span>
+        <button id="download" class="plain" type="button" title="Save your code as main.c">Download</button>
+        <button id="reset" class="plain" type="button" title="Go back to the starter code">Reset</button>
+      </div>
+      <div id="editor"></div>
+    </section>
+
+    <section id="io" aria-label="Input and output">
+      <label class="io-label" for="stdin">Input <small>typed before you run: what scanf and fgets will read</small></label>
+      <textarea id="stdin" spellcheck="false" placeholder="For example: 4 5"></textarea>
+      <div class="io-label">Output</div>
+      <div id="output" class="output" tabindex="0"><p class="hint">Press <b>Run</b> (or Ctrl+Enter) to compile and run your program.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    Runs entirely in your browser: Clang 22 compiled to WebAssembly. Your code is never sent to a server.
+    The compiler (about 100 MB) downloads once, then works offline.
+    <a href="https://github.com/fmsabisai/C-Primer-UNAM-2025-">Course notes</a>
+  </footer>
+</body>
+</html>
